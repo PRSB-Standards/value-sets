@@ -1,16 +1,9 @@
 {
-  "resourceType": "ValueSet",
-  "title": "Epilepsy co-mobidity",
-  "status": "active",
-  "compose": {
-    "include": [],
-    "exclude": []
-  },
   "_libraryMeta": {
-    "version": "1-build.0.0",
-    "slug": "epilepsy-co-mobidity",
     "collection": "epilepsy",
-    "updatedAt": "2026-12-08T10:42:30.929527+00:00",
+    "slug": "epilepsy-co-mobidity",
+    "updatedAt": "2026-12-08T10:47:29.760811+00:00",
+    "version": "1-build.0.1",
     "createdBy": "scb1966",
     "createdAt": "2026-12-08T10:42:30.929527+00:00",
     "changeLog": [
@@ -19,7 +12,44 @@
         "reason": "Initial creation",
         "date": "2026-12-08T10:42:30.929527+00:00",
         "author": "scb1966"
+      },
+      {
+        "version": "1-build.0.1",
+        "reason": "added codes",
+        "date": "2026-12-08T10:47:29.760811+00:00",
+        "author": "scb1966"
       }
     ]
-  }
+  },
+  "compose": {
+    "include": [
+      {
+        "filter": [
+          {
+            "op": "=",
+            "property": "constraint",
+            "value": "<< 406506008 |Attention deficit hyperactivity disorder| OR << 35919005 |Autism spectrum disorder| OR 248041005 |Challenging behaviour| OR 48694002 |Anxiousness| OR << 197480006 |Anxiety disorder| OR << 35489007 |Depression| OR << 128188000 |Cerebral palsy| OR 34713006 |Vitamin D deficiency| OR << 110359009 |Learning disability|"
+          }
+        ],
+        "system": "http://snomed.info/sct"
+      }
+    ]
+  },
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "title": "Epilepsy co-mobidity",
+  "url": "https://ramseysystems.co.uk/fhir/ValueSet/epilepsy-co-mobidity-a22036c2b7ff",
+  "description": "A summary of the problems (including diagnosed conditions) that require investigation or treatment.\n\nThis section records medical, psychological, or developmental conditions that co-exist alongside epilepsy. Comorbidities are distinct from seizure episodes or the epilepsy diagnosis itself, but they may significantly influence the presentation, management, prognosis, and outcomes of epilepsy.",
+  "_bindingStrength": "preferred",
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "GB",
+          "display": "United Kingdom"
+        }
+      ]
+    }
+  ]
 }
