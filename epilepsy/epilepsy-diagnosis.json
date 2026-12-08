@@ -1,16 +1,9 @@
 {
-  "resourceType": "ValueSet",
-  "title": "Epilepsy diagnosis",
-  "status": "active",
-  "compose": {
-    "include": [],
-    "exclude": []
-  },
   "_libraryMeta": {
-    "version": "1-build.0.0",
-    "slug": "epilepsy-diagnosis",
     "collection": "epilepsy",
-    "updatedAt": "2026-12-08T10:31:24.917471+00:00",
+    "slug": "epilepsy-diagnosis",
+    "updatedAt": "2026-12-08T10:32:48.438471+00:00",
+    "version": "1-build.0.1",
     "createdBy": "scb1966",
     "createdAt": "2026-12-08T10:31:24.917471+00:00",
     "changeLog": [
@@ -19,7 +12,66 @@
         "reason": "Initial creation",
         "date": "2026-12-08T10:31:24.917471+00:00",
         "author": "scb1966"
+      },
+      {
+        "version": "1-build.0.1",
+        "reason": "added codes",
+        "date": "2026-12-08T10:32:48.438471+00:00",
+        "author": "scb1966"
       }
     ]
-  }
+  },
+  "compose": {
+    "include": [
+      {
+        "concept": [
+          {
+            "code": "84757009",
+            "display": "Epilepsy"
+          }
+        ],
+        "system": "http://snomed.info/sct"
+      }
+    ]
+  },
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "title": "Epilepsy diagnosis",
+  "_builderState": {
+    "mode": "snomed-tree",
+    "roots": [
+      {
+        "code": "84757009",
+        "display": "Epilepsy"
+      }
+    ],
+    "decisions": [
+      {
+        "code": "84757009",
+        "display": "Epilepsy",
+        "action": "include-only",
+        "rootCode": "84757009"
+      }
+    ],
+    "search": {
+      "query": "84757009",
+      "activeOnly": true,
+      "refsetCode": "",
+      "inspectingCode": "84757009"
+    }
+  },
+  "url": "https://ramseysystems.co.uk/fhir/ValueSet/epilepsy-diagnosis-7abb234aed0c",
+  "description": "The diagnosis of epilepsy recorded.",
+  "_bindingStrength": "preferred",
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "GB",
+          "display": "United Kingdom"
+        }
+      ]
+    }
+  ]
 }
