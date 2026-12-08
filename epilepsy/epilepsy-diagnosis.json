@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "title": "Epilepsy diagnosis",
+  "status": "active",
+  "compose": {
+    "include": [],
+    "exclude": []
+  },
+  "_libraryMeta": {
+    "version": "1-build.0.0",
+    "slug": "epilepsy-diagnosis",
+    "collection": "epilepsy",
+    "updatedAt": "2026-12-08T10:31:24.917471+00:00",
+    "createdBy": "scb1966",
+    "createdAt": "2026-12-08T10:31:24.917471+00:00",
+    "changeLog": [
+      {
+        "version": "1-build.0.0",
+        "reason": "Initial creation",
+        "date": "2026-12-08T10:31:24.917471+00:00",
+        "author": "scb1966"
+      }
+    ]
+  }
+}
