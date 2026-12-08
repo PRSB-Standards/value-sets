@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "title": "WRIST-Epilepsy",
+  "status": "active",
+  "compose": {
+    "include": [],
+    "exclude": []
+  },
+  "_libraryMeta": {
+    "version": "1-build.0.0",
+    "slug": "wrist-epilepsy",
+    "collection": "epilepsy",
+    "updatedAt": "2026-12-08T09:31:47.408346+00:00",
+    "createdBy": "scb1966",
+    "createdAt": "2026-12-08T09:31:47.408346+00:00",
+    "changeLog": [
+      {
+        "version": "1-build.0.0",
+        "reason": "Initial creation",
+        "date": "2026-12-08T09:31:47.408346+00:00",
+        "author": "scb1966"
+      }
+    ]
+  }
+}
