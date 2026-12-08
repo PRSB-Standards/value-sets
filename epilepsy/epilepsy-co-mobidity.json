@@ -1,9 +1,10 @@
 {
+  "_bindingStrength": "preferred",
   "_libraryMeta": {
     "collection": "epilepsy",
     "slug": "epilepsy-co-mobidity",
-    "updatedAt": "2026-12-08T10:47:29.760811+00:00",
-    "version": "1-build.0.1",
+    "updatedAt": "2026-12-08T10:58:31.256705+00:00",
+    "version": "1-build.0.2",
     "createdBy": "scb1966",
     "createdAt": "2026-12-08T10:42:30.929527+00:00",
     "changeLog": [
@@ -17,6 +18,12 @@
         "version": "1-build.0.1",
         "reason": "added codes",
         "date": "2026-12-08T10:47:29.760811+00:00",
+        "author": "scb1966"
+      },
+      {
+        "version": "1-build.0.2",
+        "reason": "spelling",
+        "date": "2026-12-08T10:58:31.256705+00:00",
         "author": "scb1966"
       }
     ]
@@ -35,12 +42,7 @@
       }
     ]
   },
-  "resourceType": "ValueSet",
-  "status": "draft",
-  "title": "Epilepsy co-mobidity",
-  "url": "https://ramseysystems.co.uk/fhir/ValueSet/epilepsy-co-mobidity-a22036c2b7ff",
   "description": "A summary of the problems (including diagnosed conditions) that require investigation or treatment.\n\nThis section records medical, psychological, or developmental conditions that co-exist alongside epilepsy. Comorbidities are distinct from seizure episodes or the epilepsy diagnosis itself, but they may significantly influence the presentation, management, prognosis, and outcomes of epilepsy.",
-  "_bindingStrength": "preferred",
   "jurisdiction": [
     {
       "coding": [
@@ -51,5 +53,9 @@
         }
       ]
     }
-  ]
+  ],
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "title": "Epilepsy co-morbidity",
+  "url": "https://ramseysystems.co.uk/fhir/ValueSet/epilepsy-co-mobidity-a22036c2b7ff"
 }
