@@ -1,143 +1,158 @@
 {
-  "resourceType": "ValueSet",
-  "status": "draft",
-  "url": "https://ramseysystems.co.uk/fhir/ValueSet/seizure-trigger-e137eaa9c3c1",
-  "name": "seizure-trigger",
-  "title": "Seizure trigger",
-  "text": {
-    "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Seizure trigger</p></div>"
-  },
-  "compose": {
-    "include": [
-      {
-        "system": "http://snomed.info/sct",
-        "concept": [
-          {
-            "code": "401019004",
-            "display": "Trigger factor for seizure"
-          },
-          {
-            "code": "182838006",
-            "display": "Change of medication"
-          },
-          {
-            "code": "1269470004",
-            "display": "Individual dose of drug or medicament not taken"
-          },
-          {
-            "code": "129834002",
-            "display": "Noncompliance with medication regimen"
-          },
-          {
-            "code": "424540004",
-            "display": "Does not follow recommended medication dosage"
-          },
-          {
-            "code": "6131000124104",
-            "display": "Medication taken at higher dose than recommended"
-          },
-          {
-            "code": "6121000124102",
-            "display": "Medication taken at lower dose than recommended"
-          },
-          {
-            "code": "448176008",
-            "display": "Uses less medication than prescribed"
-          },
-          {
-            "code": "275928001",
-            "display": "Drugs - partial non-compliance"
-          },
-          {
-            "code": "275927006",
-            "display": "Drugs - total non-compliance"
-          },
-          {
-            "code": "454161000124103",
-            "display": "Noncompliance with medication regimen due to cognitive impairment"
-          },
-          {
-            "code": "454211000124107",
-            "display": "Noncompliance with medication regimen due to visual impairment"
-          },
-          {
-            "code": "454631000124104",
-            "display": "Refuses to discontinue medication"
-          },
-          {
-            "code": "301345002",
-            "display": "Difficulty sleeping"
-          },
-          {
-            "code": "224960004",
-            "display": "Tired"
-          },
-          {
-            "code": "60119000",
-            "display": "Exhaustion"
-          },
-          {
-            "code": "130989002",
-            "display": "Sleep deprivation"
-          },
-          {
-            "code": "219006",
-            "display": "Current drinker"
-          },
-          {
-            "code": "424848002",
-            "display": "Recreational drug user"
-          },
-          {
-            "code": "73595000",
-            "display": "Stress"
-          },
-          {
-            "code": "48694002",
-            "display": "Anxiety"
-          },
-          {
-            "code": "386661006",
-            "display": "Fever"
-          },
-          {
-            "code": "39104002",
-            "display": "Illness"
-          },
-          {
-            "code": "422400008",
-            "display": "Vomiting"
-          },
-          {
-            "code": "230444006",
-            "display": "Menstrual epilepsy"
-          },
-          {
-            "code": "83765003",
-            "display": "Boredom"
-          },
-          {
-            "code": "55350005",
-            "display": "Hungry"
-          },
-          {
-            "code": "34095006",
-            "display": "Dehydration"
-          },
-          {
-            "code": "724694006",
-            "display": "Harmful pattern of use of caffeine"
-          },
-          {
-            "code": "1263514008",
-            "display": "Seizure due to migraine with aura"
-          }
-        ]
-      }
-    ]
-  },
+  "_bindingStrength": "preferred",
   "_builderState": {
+    "decisions": [
+      {
+        "action": "include-only",
+        "code": "401019004",
+        "display": "Trigger factor for seizure"
+      },
+      {
+        "action": "include-only",
+        "code": "182838006",
+        "display": "Change of medication"
+      },
+      {
+        "action": "include-only",
+        "code": "1269470004",
+        "display": "Individual dose of drug or medicament not taken"
+      },
+      {
+        "action": "include-only",
+        "code": "129834002",
+        "display": "Noncompliance with medication regimen"
+      },
+      {
+        "action": "include-only",
+        "code": "424540004",
+        "display": "Does not follow recommended medication dosage"
+      },
+      {
+        "action": "include-only",
+        "code": "6131000124104",
+        "display": "Medication taken at higher dose than recommended"
+      },
+      {
+        "action": "include-only",
+        "code": "6121000124102",
+        "display": "Medication taken at lower dose than recommended"
+      },
+      {
+        "action": "include-only",
+        "code": "448176008",
+        "display": "Uses less medication than prescribed"
+      },
+      {
+        "action": "include-only",
+        "code": "275928001",
+        "display": "Drugs - partial non-compliance"
+      },
+      {
+        "action": "include-only",
+        "code": "275927006",
+        "display": "Drugs - total non-compliance"
+      },
+      {
+        "action": "include-only",
+        "code": "454161000124103",
+        "display": "Noncompliance with medication regimen due to cognitive impairment"
+      },
+      {
+        "action": "include-only",
+        "code": "454211000124107",
+        "display": "Noncompliance with medication regimen due to visual impairment"
+      },
+      {
+        "action": "include-only",
+        "code": "454631000124104",
+        "display": "Refuses to discontinue medication"
+      },
+      {
+        "action": "include-only",
+        "code": "301345002",
+        "display": "Difficulty sleeping"
+      },
+      {
+        "action": "include-only",
+        "code": "224960004",
+        "display": "Tired"
+      },
+      {
+        "action": "include-only",
+        "code": "60119000",
+        "display": "Exhaustion"
+      },
+      {
+        "action": "include-only",
+        "code": "130989002",
+        "display": "Sleep deprivation"
+      },
+      {
+        "action": "include-only",
+        "code": "219006",
+        "display": "Current drinker"
+      },
+      {
+        "action": "include-only",
+        "code": "424848002",
+        "display": "Recreational drug user"
+      },
+      {
+        "action": "include-only",
+        "code": "73595000",
+        "display": "Stress"
+      },
+      {
+        "action": "include-only",
+        "code": "48694002",
+        "display": "Anxiety"
+      },
+      {
+        "action": "include-only",
+        "code": "386661006",
+        "display": "Fever"
+      },
+      {
+        "action": "include-only",
+        "code": "39104002",
+        "display": "Illness"
+      },
+      {
+        "action": "include-only",
+        "code": "422400008",
+        "display": "Vomiting"
+      },
+      {
+        "action": "include-only",
+        "code": "230444006",
+        "display": "Menstrual epilepsy"
+      },
+      {
+        "action": "include-only",
+        "code": "83765003",
+        "display": "Boredom"
+      },
+      {
+        "action": "include-only",
+        "code": "55350005",
+        "display": "Hungry"
+      },
+      {
+        "action": "include-only",
+        "code": "34095006",
+        "display": "Dehydration"
+      },
+      {
+        "action": "include-only",
+        "code": "724694006",
+        "display": "Harmful pattern of use of caffeine"
+      },
+      {
+        "action": "include-only",
+        "code": "1263514008",
+        "display": "Seizure due to migraine with aura"
+      }
+    ],
     "mode": "snomed-tree",
     "roots": [
       {
@@ -260,166 +275,13 @@
         "code": "1263514008",
         "display": "Seizure due to migraine with aura"
       }
-    ],
-    "decisions": [
-      {
-        "code": "401019004",
-        "display": "Trigger factor for seizure",
-        "action": "include-only"
-      },
-      {
-        "code": "182838006",
-        "display": "Change of medication",
-        "action": "include-only"
-      },
-      {
-        "code": "1269470004",
-        "display": "Individual dose of drug or medicament not taken",
-        "action": "include-only"
-      },
-      {
-        "code": "129834002",
-        "display": "Noncompliance with medication regimen",
-        "action": "include-only"
-      },
-      {
-        "code": "424540004",
-        "display": "Does not follow recommended medication dosage",
-        "action": "include-only"
-      },
-      {
-        "code": "6131000124104",
-        "display": "Medication taken at higher dose than recommended",
-        "action": "include-only"
-      },
-      {
-        "code": "6121000124102",
-        "display": "Medication taken at lower dose than recommended",
-        "action": "include-only"
-      },
-      {
-        "code": "448176008",
-        "display": "Uses less medication than prescribed",
-        "action": "include-only"
-      },
-      {
-        "code": "275928001",
-        "display": "Drugs - partial non-compliance",
-        "action": "include-only"
-      },
-      {
-        "code": "275927006",
-        "display": "Drugs - total non-compliance",
-        "action": "include-only"
-      },
-      {
-        "code": "454161000124103",
-        "display": "Noncompliance with medication regimen due to cognitive impairment",
-        "action": "include-only"
-      },
-      {
-        "code": "454211000124107",
-        "display": "Noncompliance with medication regimen due to visual impairment",
-        "action": "include-only"
-      },
-      {
-        "code": "454631000124104",
-        "display": "Refuses to discontinue medication",
-        "action": "include-only"
-      },
-      {
-        "code": "301345002",
-        "display": "Difficulty sleeping",
-        "action": "include-only"
-      },
-      {
-        "code": "224960004",
-        "display": "Tired",
-        "action": "include-only"
-      },
-      {
-        "code": "60119000",
-        "display": "Exhaustion",
-        "action": "include-only"
-      },
-      {
-        "code": "130989002",
-        "display": "Sleep deprivation",
-        "action": "include-only"
-      },
-      {
-        "code": "219006",
-        "display": "Current drinker",
-        "action": "include-only"
-      },
-      {
-        "code": "424848002",
-        "display": "Recreational drug user",
-        "action": "include-only"
-      },
-      {
-        "code": "73595000",
-        "display": "Stress",
-        "action": "include-only"
-      },
-      {
-        "code": "48694002",
-        "display": "Anxiety",
-        "action": "include-only"
-      },
-      {
-        "code": "386661006",
-        "display": "Fever",
-        "action": "include-only"
-      },
-      {
-        "code": "39104002",
-        "display": "Illness",
-        "action": "include-only"
-      },
-      {
-        "code": "422400008",
-        "display": "Vomiting",
-        "action": "include-only"
-      },
-      {
-        "code": "230444006",
-        "display": "Menstrual epilepsy",
-        "action": "include-only"
-      },
-      {
-        "code": "83765003",
-        "display": "Boredom",
-        "action": "include-only"
-      },
-      {
-        "code": "55350005",
-        "display": "Hungry",
-        "action": "include-only"
-      },
-      {
-        "code": "34095006",
-        "display": "Dehydration",
-        "action": "include-only"
-      },
-      {
-        "code": "724694006",
-        "display": "Harmful pattern of use of caffeine",
-        "action": "include-only"
-      },
-      {
-        "code": "1263514008",
-        "display": "Seizure due to migraine with aura",
-        "action": "include-only"
-      }
     ]
   },
-  "_bindingStrength": "preferred",
   "_libraryMeta": {
-    "version": "1-build.0.0",
-    "slug": "seizure-trigger",
     "collection": "epilepsy",
-    "updatedAt": "2026-12-08T10:19:42.541093+00:00",
+    "slug": "seizure-trigger",
+    "updatedAt": "2026-12-08T10:30:31.368590+00:00",
+    "version": "1-build.0.1",
     "createdBy": "scb1966",
     "createdAt": "2026-12-08T10:19:42.541093+00:00",
     "changeLog": [
@@ -428,7 +290,163 @@
         "reason": "Import from seizure_trigger_0.1.0.xlsx",
         "date": "2026-12-08T10:19:42.541093+00:00",
         "author": "scb1966"
+      },
+      {
+        "version": "1-build.0.1",
+        "reason": "metadata change",
+        "date": "2026-12-08T10:30:31.368590+00:00",
+        "author": "scb1966"
       }
     ]
-  }
+  },
+  "compose": {
+    "include": [
+      {
+        "concept": [
+          {
+            "code": "401019004",
+            "display": "Trigger factor for seizure"
+          },
+          {
+            "code": "182838006",
+            "display": "Change of medication"
+          },
+          {
+            "code": "1269470004",
+            "display": "Individual dose of drug or medicament not taken"
+          },
+          {
+            "code": "129834002",
+            "display": "Noncompliance with medication regimen"
+          },
+          {
+            "code": "424540004",
+            "display": "Does not follow recommended medication dosage"
+          },
+          {
+            "code": "6131000124104",
+            "display": "Medication taken at higher dose than recommended"
+          },
+          {
+            "code": "6121000124102",
+            "display": "Medication taken at lower dose than recommended"
+          },
+          {
+            "code": "448176008",
+            "display": "Uses less medication than prescribed"
+          },
+          {
+            "code": "275928001",
+            "display": "Drugs - partial non-compliance"
+          },
+          {
+            "code": "275927006",
+            "display": "Drugs - total non-compliance"
+          },
+          {
+            "code": "454161000124103",
+            "display": "Noncompliance with medication regimen due to cognitive impairment"
+          },
+          {
+            "code": "454211000124107",
+            "display": "Noncompliance with medication regimen due to visual impairment"
+          },
+          {
+            "code": "454631000124104",
+            "display": "Refuses to discontinue medication"
+          },
+          {
+            "code": "301345002",
+            "display": "Difficulty sleeping"
+          },
+          {
+            "code": "224960004",
+            "display": "Tired"
+          },
+          {
+            "code": "60119000",
+            "display": "Exhaustion"
+          },
+          {
+            "code": "130989002",
+            "display": "Sleep deprivation"
+          },
+          {
+            "code": "219006",
+            "display": "Current drinker"
+          },
+          {
+            "code": "424848002",
+            "display": "Recreational drug user"
+          },
+          {
+            "code": "73595000",
+            "display": "Stress"
+          },
+          {
+            "code": "48694002",
+            "display": "Anxiety"
+          },
+          {
+            "code": "386661006",
+            "display": "Fever"
+          },
+          {
+            "code": "39104002",
+            "display": "Illness"
+          },
+          {
+            "code": "422400008",
+            "display": "Vomiting"
+          },
+          {
+            "code": "230444006",
+            "display": "Menstrual epilepsy"
+          },
+          {
+            "code": "83765003",
+            "display": "Boredom"
+          },
+          {
+            "code": "55350005",
+            "display": "Hungry"
+          },
+          {
+            "code": "34095006",
+            "display": "Dehydration"
+          },
+          {
+            "code": "724694006",
+            "display": "Harmful pattern of use of caffeine"
+          },
+          {
+            "code": "1263514008",
+            "display": "Seizure due to migraine with aura"
+          }
+        ],
+        "system": "http://snomed.info/sct"
+      }
+    ]
+  },
+  "name": "seizure-trigger",
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "text": {
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Seizure trigger</p></div>",
+    "status": "generated"
+  },
+  "title": "Seizure trigger",
+  "url": "https://ramseysystems.co.uk/fhir/ValueSet/seizure-trigger-e137eaa9c3c1",
+  "description": "These are the factors reported to precipitate seizures. Precipitating factors are specific circumstances that trigger a seizure in a person with epilepsy, and they can include lifestyle factors like sleep deprivation, stress, missed medication, and alcohol or recreational drug use. Other triggers can be illness, flashing lights (photosensitivity), hormonal changes like the menstrual cycle, and even certain foods or dehydration.",
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "GB",
+          "display": "United Kingdom"
+        }
+      ]
+    }
+  ]
 }
